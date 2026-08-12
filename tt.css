@@ -1,0 +1,109 @@
+#logo{
+    text-align: right;
+    color: white;
+    font-family:  monospace;
+    font-size: 40px;
+}
+#navbar{
+    background-color: orange;
+    padding: 10px;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#home{
+    color: white;
+    text-decoration: none;
+    margin-left: 800px;
+    padding: 10px;
+}
+#packages{
+   color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+#contact{
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+#about{
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+body{
+    background-image:url("imgs.jpg");
+        background-repeat: no-repeat;
+        background-position: center;
+        min-height: 100vh;
+        background-size: cover;
+        brightness: 0.8;
+       
+    }
+    #main{
+        text-align: center;
+        color:#172554;
+        padding-top: 250px;
+        font-size: 40px;
+    }
+    button{
+        background-color:#ff8c00;
+        color: white;
+        padding: 10px;
+        border-radius: 10px;
+        font-size: 20px;
+    }
+   footer{
+    background-color: orange;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    cursor: pointer;
+   }
+   .destinations{
+    padding:50px;
+    text align: center;
+   }
+   .dest-grid{
+    display:flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+   }
+   .card{
+    width: 300px;
+    border-radius: 10px;
+    background-color: white;
+    padding: 20px;
+    overflow: hidden;
+   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    
+   }
+   .card img{
+    width: 100%;
+    border-radius: 10px;
+   height: 170px;
+   object-fit: cover;
+   }
+   .package-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+   .card h3{
+    margin-top: 10px;
+    
+   }
+   h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   }
+  h1{
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  }
+  a{
+    text-decoration: none;
+  }

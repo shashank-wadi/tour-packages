@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Your Trip</title>
+
+    <link rel="stylesheet" href="booking.css">
+</head>
+
+<body>
+
+    <div class="booking-container">
+
+        <h1>✈️ Book Your Trip</h1>
+
+        <form id="bookingForm">
+
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter phone number" required>
+
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+
+            <label for="package">Choose Package</label>
+
+            <select id="package" required>
+
+                <option value="">Select Package</option>
+
+                <option value="Goa Beach Escape">
+                    Goa Beach Escape - ₹4,999
+                </option>
+
+                <option value="Manali Adventure">
+                    Manali Adventure - ₹8,999
+                </option>
+
+                <option value="Mysore Heritage Tour">
+                    Mysore Heritage Tour - ₹3,499
+                </option>
+
+                <option value="Kerala Nature Escape">
+                    Kerala Nature Escape - ₹7,499
+                </option>
+
+                <option value="Rajasthan Royal Journey">
+                    Rajasthan Royal Journey - ₹12,999
+                </option>
+
+                <option value="Kashmir Paradise Trip">
+                    Kashmir Paradise Trip - ₹14,999
+                </option>
+
+            </select>
+
+
+            <label for="travelers">Number of Travelers</label>
+
+            <input
+                type="number"
+                id="travelers"
+                min="1"
+                max="3"
+                value="1"
+                required
+            >
+
+
+            <label for="date">Travel Date</label>
+
+            <input
+                type="date"
+                id="date"
+                required
+            >
+
+
+            <button type="submit">
+                Confirm Booking
+            </button>
+
+        </form>
+
+        <div id="message"></div>
+
+    </div>
+
+
+    <script src="booking.js"></script>
+
+</body>
+
+</html>
